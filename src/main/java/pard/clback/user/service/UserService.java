@@ -15,15 +15,15 @@ public class UserService {
 
     public void save(UserRequestDto.CreateUser req){
         User user = User.builder()
-                .name(req.getName())
-                .part(req.getPart())
-                .age(req.getAge())
+                .name(req.getUser_name())
+                .part(req.getPard_part())
+                .age(req.getUser_age())
                 .build();
         userRepo.save(user);
     }
 
     public List<User> readUser(String part){
-        if(Objects.equals(part, "all")){
+        if(Objects.equals(part,"all")){
             return userRepo.findAll();
         }
         else {
@@ -33,7 +33,7 @@ public class UserService {
 
     public void update(Long id, UserRequestDto.CreateUser req){
         User user = userRepo.findById(id).orElseThrow(RuntimeException::new);
-        user.update(req.getName(),req.getAge(), req.getPart());
+        user.update(req.getUser_name(),req.getUser_age(), req.getPard_part());
         userRepo.save(user);
     }
 

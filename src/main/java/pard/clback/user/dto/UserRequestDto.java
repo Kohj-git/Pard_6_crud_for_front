@@ -12,9 +12,9 @@ public class UserRequestDto {
     @NoArgsConstructor
     @AllArgsConstructor
     public static class CreateUser {
-        private String name;
-        private Integer age;
-        private String part;
+        private String user_name;
+        private Integer user_age;
+        private String pard_part;
     }
 
     @Getter
@@ -22,8 +22,8 @@ public class UserRequestDto {
     @NoArgsConstructor
     @AllArgsConstructor
     public static class UpdateUser {
-        private String name;
-        private Integer age;
-        private String part;
+        private String user_name;
+        private Integer user_age;
+        private String pard_part;
     }
 }

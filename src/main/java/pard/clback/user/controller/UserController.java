@@ -33,6 +33,7 @@ public class UserController {
         userService.update(id, req);
     }
 
+
     @Operation(summary = "Delete User", description = "Delete a user record from the system by ID.")
     @DeleteMapping("/{id}")
     public void delete(@PathVariable Long id) {

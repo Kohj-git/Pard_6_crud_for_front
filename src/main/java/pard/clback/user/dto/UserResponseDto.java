@@ -15,8 +15,8 @@ public class UserResponseDto {
     @JsonInclude(JsonInclude.Include.NON_NULL)
     public static class UserDetail {
         private Long id;
-        private String name;
-        private Integer age;
-        private String part;
+        private String user_name;
+        private Integer user_age;
+        private String pard_part;
     }
 }
